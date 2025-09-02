@@ -1,0 +1,15 @@
+home:
+  title: "AI Farmers – Smarter farming decisions, every season"
+  description: "AI-powered crop advisory, weather insights, and soil-friendly recommendations to help farmers improve yield and sustainability."
+features:
+  title: "Features – AI Farmers"
+  description: "Crop advisory, weather dashboard, soil health tracking, and pest detection to guide every season’s decisions."
+about:
+  title: "About – AI Farmers"
+  description: "Our mission is to empower farmers with AI-driven, locally-relevant insights."
+contact:
+  title: "Contact – AI Farmers"
+  description: "Get in touch for crop advice, support, or partnerships."
+privacy:
+  title: "Privacy – AI Farmers"
+  description: "How we handle your information and protect your privacy."

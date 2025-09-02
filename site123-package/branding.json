@@ -1,0 +1,19 @@
+{
+  "palette": {
+    "primary": "#2E7D32",
+    "primary700": "#1F5A24",
+    "primary400": "#66BB6A",
+    "secondary": "#8BC34A",
+    "accent": "#FFB300",
+    "bg": "#F9FBF7",
+    "surface": "#FFFFFF",
+    "text": "#1B1B1B",
+    "textMuted": "#4E5A52",
+    "border": "#E6E8E6"
+  },
+  "typography": {
+    "headings": "Poppins, Inter, system-ui",
+    "body": "Source Sans 3, Roboto, system-ui",
+    "scale": "8px"
+  }
+}
