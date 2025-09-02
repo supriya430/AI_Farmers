@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "AI Farmers",
+    "slug": "ai-farmers-mobile",
+    "scheme": "aifarmers",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F9FBF7"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "expo-location",
+      "expo-image-picker",
+      "expo-notifications"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F9FBF7"
+      },
+      "package": "com.ai.farmers"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "extra": {
+      "openWeatherApiKey": ""
+    }
+  }
+}
